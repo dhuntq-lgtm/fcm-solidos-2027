@@ -4,7 +4,7 @@
 @media(max-width:390px){.brand-mark{font-size:15px}.brand-mark.solids{font-size:14px}.brand{gap:7px}.topic-grid{grid-template-columns:1fr}.participate-cards{grid-template-columns:1fr}.info-grid{grid-template-columns:1fr}.hero h1{font-size:48px}}
 /* Fondo de la portada */
 .hero {
-    background-image: url("fondo_congreso.png");
+    background-image: url("fondo-congreso.png");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
