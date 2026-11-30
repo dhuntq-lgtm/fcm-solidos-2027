@@ -104,3 +104,11 @@
     background: #ffffff;
     color: #102a43;
 }
+.topic-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+    display: block;
+}
