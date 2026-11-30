@@ -77,3 +77,30 @@
     grid-template-columns: 1fr;
   }
 }
+/* Selector de encuentros */
+.meeting-selector {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: #102a43;
+}
+
+.meeting-tab {
+    color: white;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.meeting-tab:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.meeting-tab.active {
+    background: #ffffff;
+    color: #102a43;
+}
