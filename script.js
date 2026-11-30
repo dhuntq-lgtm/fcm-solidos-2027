@@ -23,6 +23,7 @@ const translations = {
 committees_title: "Comités",
 scientific_committee: "Comité Científico",
 organizing_committee: "Comité Organizador",
+    nav_committees: "Comités",
     participate_kicker:"PARTICIPACIÓN",participate_title:"Formá parte del encuentro.",participate_text:"La información sobre inscripción, presentación de trabajos y fechas relevantes se anunciará próximamente.",registration_title:"Inscripción",registration_text:"Próximamente: modalidades, aranceles e instrucciones de inscripción.",abstract_title:"Envío de resúmenes",abstract_text:"Próximamente: pautas para preparar y enviar contribuciones.",coming_soon:"PRÓXIMAMENTE",
     info_kicker:"PLANIFICÁ TU PARTICIPACIÓN",info_title:"Información del encuentro",info_date_label:"FECHA",info_date:"Diciembre de 2027",info_date_desc:"Las fechas exactas se anunciarán próximamente.",info_venue_label:"SEDE",info_venue_desc:"Provincia de Buenos Aires, Argentina. Próximamente se brindarán detalles de la sede.",info_program_label:"PROGRAMA",info_program:"En preparación",info_program_desc:"El programa científico estará disponible más adelante.",info_contact_label:"CONTACTO",info_contact:"Comité organizador",info_contact_desc:"Los datos de contacto se publicarán próximamente.",
     footer_desc:"Encuentro de Física de la Materia Condensada y Física de Sólidos",back_top:"Volver arriba ↑",footer_location:"San Martín, Buenos Aires, Argentina"
@@ -49,6 +50,7 @@ skip:"Skip to content",nav_about:"About",nav_topics:"Topics",nav_committees:"Com
     topics_note:"Preliminary list, subject to review by the organizing committee.",
     committees_kicker:"ORGANIZATION",
 committees_title: "Committees",
+    nav_committees: "Committees",
 scientific_committee: "Scientific Committee",
 organizing_committee: "Organizing Committee",
     participate_kicker:"PARTICIPATION",participate_title:"Be part of the meeting.",participate_text:"Information about registration, abstract submission, and important dates will be announced soon.",registration_title:"Registration",registration_text:"Coming soon: registration options, fees, and instructions.",abstract_title:"Abstract submission",abstract_text:"Coming soon: guidelines for preparing and submitting contributions.",coming_soon:"COMING SOON",
